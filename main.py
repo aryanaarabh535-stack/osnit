@@ -6,10 +6,8 @@ app = Client(
     bot_token=BOT_TOKEN,
     api_id=API_ID,
     api_hash=API_HASH,
+    plugins=dict(root="handlers"),
 )
-
-import handlers.user
-import handlers.admin
 
 if __name__ == "__main__":
     print("Bot starting...")
