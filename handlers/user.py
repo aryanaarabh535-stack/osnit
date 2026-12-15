@@ -5,7 +5,7 @@ from pyrogram.types import Message, CallbackQuery
 from config import FORCE_SUB_CHANNELS, RATE_LIMIT_SECONDS
 from database import ensure_user, is_banned, bump_query
 from sources.aggregator import lookup_number
-from keyboards import result_keyboard, force_sub_keyboard, back_keyboard
+from keyboards import result_keyboard, force_sub_keyboard
 
 _last_lookup = {}
 
